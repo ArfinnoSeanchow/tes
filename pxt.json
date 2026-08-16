@@ -1,0 +1,16 @@
+{
+  "name": "pxt-roboshortcut",
+  "version": "0.1.0",
+  "description": "Shortcut-first robotics blocks for Microsoft MakeCode micro:bit.",
+  "license": "MIT",
+  "dependencies": {
+    "core": "*",
+    "microbit": "*"
+  },
+  "files": [
+    "pxt.json",
+    "main.ts",
+    "README.md",
+    "LICENSE"
+  ]
+}
